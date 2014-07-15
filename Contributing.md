@@ -41,14 +41,16 @@ If you have no idea what to work on but still want to help, that's brilliant too
 
 ### Coding style
 
-We follow [Oracle's code conventions for the Java programming language](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html). Indentation is 4 spaces.
+- We follow [Oracle's code conventions for the Java programming language](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html).
+- Indentation is 4 spaces.
+- Consistency is what matters most - please make sure your changes are consistent with the surrounding code.
 
 Submitting a pull request
 -------------------------
 
 Before you submit your pull request, please make sure ...
 
-1. Your changes comply with our coding style (see above).
+1. Your code contributions comply with our coding style (see above).
 2. You have added a summary of your changes to `CHANGES.md`.
 3. You have updated `README.md` if necessary.
 
