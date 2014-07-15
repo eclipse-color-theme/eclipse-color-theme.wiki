@@ -51,8 +51,9 @@ Submitting a pull request
 Before you submit your pull request, please make sure ...
 
 1. Your code contributions comply with our coding style (see above).
-2. You have added a summary of your changes to `CHANGES.md`.
-3. You have updated `README.md` if necessary.
+2. You don't make any unrelated changes - please make separate pull requests for separate changes.
+3. You have added a summary of your changes to `CHANGES.md`.
+4. You have updated `README.md` if necessary.
 
 That saves us time and makes it quite likely that we'll merge your changes quickly.
 
