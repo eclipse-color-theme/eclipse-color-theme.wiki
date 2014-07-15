@@ -1,3 +1,7 @@
+Since pretty much all Eclipse Color Theme users are developers, and since it supports many more editors than a single person could possibly want to use, the project has always been driven by [our fantastic contributors](https://github.com/eclipse-color-theme/eclipse-color-theme/graphs/contributors).
+
+Please consider contributing if you're missing support for an editor, get annoyed by a bug or just want to help - it's greatly appreciated!
+
 Creating an editor mapping
 --------------------------
 
