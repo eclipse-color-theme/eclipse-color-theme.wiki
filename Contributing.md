@@ -59,4 +59,4 @@ That saves us time and makes it quite likely that we'll merge your changes quick
 
 We aren't always able to react right away, since this is nobody's full time job. But feel quite free to post a friendly reminder if you don't hear from anyone for weeks.
 
-Note that we currently make a release every few months, so it might take a while for your changes to make it into the stable version. The main reason for that is that we want to do some testing before releasing a new version, and we don't have the time to do that in shorter cycles. We'll probably have a [continuously released update site](https://github.com/eclipse-color-theme/eclipse-color-theme/issues/194) at some point though.
+Note that we currently make a release every few months, so it might take a while for your changes to make it into the stable version. The main reason for that is that we want to do some testing before releasing a new version, and we don't have the time to do that in shorter cycles. We'll probably have a separate [continuously released update site](https://github.com/eclipse-color-theme/eclipse-color-theme/issues/194) at some point though.
