@@ -50,7 +50,7 @@ Submitting a pull request
 
 Before you submit your pull request, please make sure ...
 
-1. Your code contributions comply with our coding style (see above).
+1. Your code contributions comply with our [coding style](https://github.com/eclipse-color-theme/eclipse-color-theme/wiki/Contributing#coding-style).
 2. You don't make any unrelated changes - please make separate pull requests for separate changes.
 3. You have added a summary of your changes to `CHANGES.md`.
 4. You have updated `README.md` if necessary.
