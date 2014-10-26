@@ -1,4 +1,5 @@
 1. For fix releases, update the version in the following files:
+ - pom.xml
  - com.github.eclipsecolortheme/META-INF/MANIFEST.MF
  - com.github.eclipsecolortheme/pom.xml
  - com.github.eclipsecolortheme.feature/feature.xml
