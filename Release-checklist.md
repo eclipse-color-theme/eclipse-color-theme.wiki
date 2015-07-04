@@ -20,7 +20,7 @@
 6. In [eclipse-color-theme.github.com](https://github.com/eclipse-color-theme/eclipse-color-theme.github.com), do:
  - `git rm update/features/* update/plugins/*`
  - `cp -r ../eclipse-color-theme/com.github.eclipsecolortheme.updatesite/target/repository/* update`
- - `cd update && rm eclipse-color-theme-update-site.zip && zip -r eclipse-color-theme-update-site.zip .. && cd ..`
+ - `rm update/eclipse-color-theme-update-site.zip && zip -r update/eclipse-color-theme-update-site.zip *`
  - `git add -A . && git commit -m "Update update site"`
  - `git push`
 
